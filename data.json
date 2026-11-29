@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:58:27.173Z",
+  "updated": "2026-11-29T23:39:25.776Z",
   "note": "Auto-updated. F1+MotoGP via GitHub Action; SX/MX/Hard Enduro/TdF via weekly Cowork task.",
   "series": {
     "f1": {
@@ -156,7 +156,7 @@
           "date": "2026-11-29",
           "name": "Abu Dhabi GP",
           "venue": "Yas Marina Circuit",
-          "winner": ""
+          "winner": "Andrea Kimi Antonelli"
         }
       ]
     },
@@ -345,12 +345,12 @@
         },
         {
           "pos": 6,
-          "name": "Fabio Di Giannantonio",
+          "name": "Raúl Fernández",
           "pts": "308"
         },
         {
           "pos": 7,
-          "name": "Raúl Fernández",
+          "name": "Fabio Di Giannantonio",
           "pts": "308"
         },
         {
